@@ -47,7 +47,7 @@ jobs:
     steps:
       - name: Maintain release PR / cut release
         id: release
-        uses: googleapis/release-please-action@45996ed1f6d02564a971a2fa1b5860e934307cf7 # v5.0.0
+        uses: googleapis/release-please-action@551209b7dd10cb61b2fbcdce28aa097d1e689759 # v5.0.3
         with:
           config-file: release-please-config.json
           manifest-file: .release-please-manifest.json
@@ -89,7 +89,7 @@ jobs:
           fetch-depth: 0
 
       - name: Set up mise (installs go/helm/kustomize/jq from .mise.toml)
-        uses: jdx/mise-action@v4
+        uses: jdx/mise-action@v5
 
       - name: Cache Go modules + build cache
         uses: actions/cache@v6
