@@ -102,7 +102,7 @@ jobs:
       # pull-requests: write + statuses: write. Widely-used first-party actions
       # above are on tags, which dependabot maintains.
       - name: Report coverage and enforce thresholds
-        uses: getsentry/codecov-action@b3db4e382bd9859c913a96093a3d369b67f59177 # 0.4.4
+        uses: getsentry/codecov-action@d46dec1f0e6900bbcfac9eef730a6e4dd8f48013 # 0.6.0
         with:
           token: ${{ secrets.GITHUB_TOKEN }}
           files: ./coverage-relative.out
